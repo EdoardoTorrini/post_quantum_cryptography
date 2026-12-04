@@ -1,0 +1,3 @@
+[submodule "theory/slide/isogeny_based"]
+	path = theory/slide/isogeny_based
+	url = git@github.com:andreavico/SQIsign_summer_school.git
